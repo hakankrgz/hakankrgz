@@ -43,6 +43,7 @@ Bilgisayar Programcılığı mezunuyum; yazılım geliştirme ve BT altyapısı 
 
 | Proje | Kısa açıklama |
 |---|---|
+| **[Ekip şifre kasası rehberi](https://github.com/hakankrgz/ekip-sifre-kasasi)** | Küçük ekiplerin şifrelerini tek yerde toplaması için rehber: hesap tablosu, yetkiler, yeni üye adımları, ilk saat planı. |
 | **[ForenSync](https://github.com/hakankrgz/FORENSYNC)** | Uzak sistemlerden disk/RAM verisi edinimi, hash doğrulama ve adli inceleme raporlaması için ekip projesi. |
 | **[IMAJER](https://github.com/hakankrgz/imajer)** | Linux ve Windows sistemlerine yönelik yapay zekâ destekli adli bilişim prototipi. |
 | **[Güvenlik Raporları](https://github.com/hakankrgz/siber-guvenlik-raporlari)** | CEH, Metasploitable 2, Gophish, OSINT ve adli bilişim çalışmaları. |
